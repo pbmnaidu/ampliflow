@@ -1,0 +1,82 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Campaigns · Ampliflow redesign by Bhanu</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7fb;color:#161b33;font:14px/1.5 "Segoe UI",system-ui,sans-serif;--line:#e3e6ef;--blue:#463ae2;--muted:#59647b}main,nav{width:min(1150px,92%);margin:auto}header{background:white;border-bottom:1px solid var(--line)}nav,.flex,button,.badge,.name,aside{display:flex;align-items:center;gap:10px}nav{height:70px}strong{font-size:21px;letter-spacing:-.8px}svg{width:18px;height:18px;flex:none}nav svg{color:var(--blue);width:32px;height:34px}small,p,footer{color:var(--muted)}small{font-size:12px}.right{margin-left:auto}button,input,select,textarea{font:inherit;color:inherit;background:white;border:1px solid #dce0eb;border-radius:9px;padding:9px 14px}button,select{cursor:pointer;font-weight:550}button:hover,select:hover{background:#f1f2ff;color:var(--blue)}:focus-visible{outline:3px solid #897fff;outline-offset:2px}.primary{background:var(--blue);color:white;border-color:transparent;box-shadow:0 2px 4px #3126ac26}.primary:hover{background:#3026bb;color:white}.avatar,.icon{display:grid;place-items:center;background:#e9e8ff;color:#483bcf;border-radius:50%;width:36px;height:36px;font-weight:650}.avatar{margin-left:8px;font-size:13px}h1{font-size:32px;letter-spacing:-1.2px;margin:0}.heading{margin:32px 0 22px}.heading p{margin:3px 0}section,article{background:white;border:1px solid var(--line);box-shadow:0 2px 4px #19215404;border-radius:16px;overflow:hidden}section{display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:24px}.metric{position:relative;padding:21px 24px 17px;isolation:isolate}.metric+.metric{border-left:1px solid var(--line)}.metric b{display:block;font-size:29px;letter-spacing:-1px;margin:5px 0 0}.metric span{font-weight:550;color:#48536c}.curve{position:absolute;bottom:0;right:0;width:43%;height:60px;z-index:-1}.tools{padding:18px 21px;flex-wrap:wrap}.tabs{display:flex;gap:4px;flex-wrap:wrap}.tabs button,.plain{background:none;border:0;padding:8px 11px;color:var(--muted);font-size:13px}.tabs button[aria-pressed=true],.tabs button:hover{background:#eeedff;color:#4033ce}.tabs small{color:inherit}.search{position:relative}.search svg{position:absolute;left:11px;top:11px;color:var(--muted)}input[type=search]{padding-left:37px;width:215px}select,input{font-size:13px;height:40px}.grid{display:grid;grid-template-columns:2.25fr 1fr .75fr .85fr .9fr 1.32fr 18px;align-items:center;gap:12px;padding:16px 24px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}.labels{background:#f8f9fc;color:var(--muted);font-size:12px;font-weight:600;padding-block:12px}.row{cursor:pointer}.row:hover{background:#f9faff}.name{padding:0;border:0;background:transparent;text-align:left;overflow-wrap:anywhere}.icon{border-radius:10px;flex:none}.badge{font-size:12px;width:fit-content;padding:4px 10px;border-radius:30px;background:#eff1f6;color:#525e76;font-weight:550;gap:6px}.badge:before{content:'';width:6px;height:6px;background:currentColor;border-radius:100%}.Active{color:#067550;background:#e2f8ef}.Paused{color:#925200;background:#fff2d8}.Finished{color:#3456ab;background:#eaf0ff}.bar{height:6px;background:#edeef7;width:100%;border-radius:6px;overflow:hidden}.bar i{display:block;background:#6257f5;height:100%;border-radius:6px}.rate{font-weight:600;display:flex;gap:10px;align-items:center}.rate span{min-width:47px}.row>svg{color:#8490a5}aside{padding:15px 24px;border-top:1px solid var(--line);justify-content:space-between}footer{text-align:center;margin:22px 0;font-size:12px}dialog{width:min(460px,94vw);border:0;border-radius:18px;color:inherit;padding:26px;overflow-wrap:anywhere}dialog::backdrop{background:#1419315e;backdrop-filter:blur(3px)}h2{margin:0;font-size:21px;letter-spacing:-.6px}dialog p{line-height:1.65}dialog label{display:block;margin:15px 0}dialog input,textarea{display:block;width:100%;margin-top:6px}dialog .flex{justify-content:space-between}dialog .bar{margin:7px 0 18px;height:9px}a{color:var(--blue)}.empty{padding:36px;text-align:center}.empty button{margin:auto}.cell small{display:none}
+@media(max-width:980px){.tools .right{margin:0}.metric{padding:16px}.curve{width:32%;height:40px}.grid{padding-inline:15px;gap:7px}.icon{display:none}}
+@media(max-width:780px){section{grid-template-columns:1fr 1fr}.metric{border:1px solid #f4f5fa}.grid{grid-template-columns:repeat(4,1fr);gap:14px 5px}.labels,.row>svg,.bar:not(dialog .bar),nav small{display:none}.name{grid-column:span 3}.icon{display:grid}.cell small{display:block;margin-bottom:3px;font-size:11px}.cell{font-size:14px}.rate{display:block}.badge{justify-self:end}.heading p{display:none}h1{font-size:25px}.tools{padding:12px}.tabs{width:100%;justify-content:space-between;gap:0}.tabs button{padding:8px 4px;font-size:12px}.tabs small{display:none}.search{flex:1;min-width:125px}input[type=search]{width:100%}select{max-width:43%;padding:5px}aside{flex-wrap:wrap;padding:14px}.heading{margin:22px 0 16px}button{padding:9px;font-size:13px;gap:5px}.metric span{font-size:12px}.metric b{font-size:23px}.metric{padding:12px}.curve{height:30px;width:30%}.avatar{display:none}nav{height:60px}strong{font-size:18px}}
+</style>
+<header><nav><svg viewBox="0 0 32 32" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"><path d="M3 12v8M9 7v18M15 3v26M21 9v14M27 6v14"/></svg><strong>Ampliflow</strong><small> / &nbsp; UI concept</small><button class="right" id="notes">Design notes ↗</button><span class=avatar>BP</span></nav></header>
+<main><div class="heading flex"><div><h1>Campaigns</h1><p id=summary></p></div><button class="primary right" id=create>＋ New campaign</button></div>
+<section id=metrics aria-label="All campaigns"></section>
+<article><div class="flex tools"><div class=tabs id=tabs></div><div class="right search"><svg viewBox="0 0 24 24" fill=none stroke=currentColor stroke-width=2><circle cx=10 cy=10 r=7 /><path d="M15 15l6 6"/></svg><input type=search id=q placeholder="Search campaigns" aria-label="Search campaigns"></div><select id=sort aria-label="Sort campaigns"><option>Default order</option><option>Reply rate ↓</option><option>Reply rate ↑</option><option>Most replies</option><option>Most leads</option></select></div>
+<div class="grid labels"><span>Campaign</span><span>Status</span><span>Leads</span><span>Messages</span><span>Replies</span><span>Reply rate</span></div>
+<div id=rows></div><aside><small id=total aria-live=polite></small><small>Reply rate = replies ÷ sequence messages sent</small></aside></article>
+<footer>Independent redesign by Bhanu Polimera · Sample data only · Changes reset on refresh</footer></main>
+<dialog id=modal aria-labelledby=title></dialog>
+<script>const data=[
+['SaaS Founders','Active',1200,480,400,60],
+['Agency Outreach','Active',680,280,200,42],
+['Marketing Leaders','Paused',950,320,300,18],
+['Product Managers','Active',820,360,320,40],
+['Fintech Founders','Active',560,230,180,27],
+['Design Partners','Finished',400,200,200,16],
+['Startup Operators','Draft',0,0,0,0]]
+const rate=d=>d[4]?100*d[5]/d[4]:null
+const pct=r=>r===null?'—':r.toFixed(1)+'%'
+const sum=i=>data.reduce((s,d)=>s+d[i],0)
+const fmt=n=>n.toLocaleString('en-US')
+const selectRows=(state,term,order)=>data.filter(d=>(state==='All'||state===d[1])&&d[0].toLowerCase().includes(term.trim().toLowerCase())).sort((a,b)=>{
+ if(order===1||order===2)return !a[4]?Number(!!b[4]):!b[4]?-1:(rate(a)-rate(b))*(order===1?-1:1)
+ return order===3?b[5]-a[5]:order===4?b[2]-a[2]:0
+})
+if(typeof document==='undefined')module.exports={data,rate,pct,sum,selectRows}
+else{
+const $=id=>document.getElementById(id)
+const q=$('q'),sort=$('sort'),modal=$('modal')
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+let state='All'
+const colors=['#5743ea','#0b907c','#b45713','#316ad8','#9951cc','#ad427b']
+const shapes=['M12 3 2 8l10 5 10-5zM2 12l10 5 10-5M2 16l10 5 10-5','M2 10 22 2l-8 20-3-9zM11 13 22 2','M3 9v6h5l12 5V4L8 9zM8 9v6l2 6H6l-2-6','M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10','M3 20h18M5 16v-4m7 4V8m7 8V4','M12 2 2 12l10 10 10-10zM2 12h20']
+const svg=p=>'<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="'+p+'"/></svg>'
+const count=s=>data.filter(d=>s==='All'||s===d[1]).length
+function render(){
+ $('summary').textContent=count('Active')+' active campaigns · All-time performance'
+ $('metrics').innerHTML=['Total leads','Invites accepted','Total replies','Reply rate'].map((s,i)=>{
+ const c=colors[[0,3,1,4][i]],path=['M0 52Q17 49 24 36T45 33T70 23T100 5','M0 51Q12 50 22 41T44 40T65 25T80 20T100 7','M0 54Q12 52 21 38T44 39T66 29T84 23T100 8','M0 53Q14 53 22 42T44 36T66 21T86 20T100 9'][i]
+ return '<div class=metric><span>'+s+'</span><b>'+[fmt(sum(2)),fmt(sum(3)),fmt(sum(5)),pct(sum(4)?sum(5)*100/sum(4):null)][i]+'</b><svg class=curve aria-hidden=true viewBox="0 0 100 60" preserveAspectRatio="none"><defs><linearGradient id="g'+i+'" x2="0" y2="1"><stop stop-color="'+c+'" stop-opacity=".19"/><stop offset="1" stop-color="'+c+'" stop-opacity="0"/></linearGradient></defs><path d="'+path+' V60H0Z" fill="url(#g'+i+')"/><path d="'+path+'" fill="none" stroke="'+c+'" stroke-width="2"/></svg></div>'
+ }).join('')
+ $('tabs').innerHTML=['All','Active','Paused','Draft','Finished'].map(s=>'<button aria-pressed="'+(s===state)+'" data-tab="'+s+'">'+s+' <small>'+count(s)+'</small></button>').join('')
+ list()
+}
+function list(){
+ const ds=selectRows(state,q.value,sort.selectedIndex)
+ $('total').textContent='Showing '+ds.length+' of '+data.length+' campaigns'
+ $('rows').innerHTML=ds.map(d=>{
+ const i=data.indexOf(d),c=colors[i%6]
+ return '<div class="grid row" data-i="'+i+'"><button class=name><span class=icon style="color:'+c+';background:'+c+'12">'+svg(shapes[i%6])+'</span>'+esc(d[0])+'</button><span class="badge '+d[1]+'">'+d[1]+'</span>'+['Leads','Messages','Replies'].map((s,j)=>'<div class=cell><small>'+s+'</small>'+fmt(d[[2,4,5][j]])+'</div>').join('')+'<div class="cell rate"><small>Reply rate</small><span>'+pct(rate(d))+'</span><div class=bar><i style="width:'+(rate(d)||0)+'%"></i></div></div>'+svg('M9 6l6 6-6 6')+'</div>'
+ }).join('')||'<div class=empty><b>No matching campaigns</b><p>Try another name or status.</p><button id=clear>Clear filters</button></div>'
+}
+function reset(){q.value='';state='All';sort.selectedIndex=0;render()}
+$('tabs').onclick=e=>{let t=e.target.closest('button');if(t){state=t.dataset.tab;render();$('tabs').querySelector('[aria-pressed=true]').focus()}}
+q.oninput=list;sort.onchange=list
+function show(title,html){
+ modal.innerHTML='<div class=flex><h2 id=title>'+esc(title)+'</h2><button class=plain aria-label="Close" id=close>✕</button></div>'+html
+ $('close').onclick=()=>modal.close();modal.showModal()
+}
+$('rows').onclick=e=>{
+ if(e.target.id==='clear')return reset()
+ const row=e.target.closest('.row');if(!row)return
+ const d=data[row.dataset.i],r=rate(d)
+ show(d[0],'<p>'+d[1]+' · All time</p>'+(r===null?'<p>No sequence messages sent yet. Reply rate is unavailable.</p><p>'+esc(d[6]||'No opening message yet.')+'</p>':['Leads','Invites accepted','Sequence messages sent','Replies'].map((s,j)=>'<div class=flex>'+s+'<b>'+fmt(d[j+2])+'</b></div><div class=bar><i style="width:'+100*d[j+2]/d[2]+'%"></i></div>').join('')+'<h2>'+pct(r)+' reply rate</h2><p>'+d[5]+' replies from '+d[4]+' sequence messages. Across all campaigns, '+pct(sum(5)*100/sum(4))+' of messages received a reply.</p>')+(['Active','Paused'].includes(d[1])?'<button class=primary id=toggle>'+(d[1]==='Active'?'Pause':'Resume')+' campaign</button>':''))
+ if($('toggle'))$('toggle').onclick=()=>{d[1]=d[1]==='Active'?'Paused':'Active';modal.close();render()}
+}
+$('create').onclick=()=>{
+ show('New campaign','<form><label>Campaign name<input required maxlength=50 name=campaign placeholder="e.g. Growth leads"></label><label>Opening message<textarea rows=4 maxlength=500 name=message></textarea></label><p>Demo draft only. Nothing will be sent.</p><button class=primary>Save draft</button></form>')
+ modal.querySelector('form').onsubmit=e=>{e.preventDefault();const f=e.target,n=f.campaign.value.trim()
+ if(!n||data.some(d=>d[0].toLowerCase()===n.toLowerCase())){f.campaign.setCustomValidity('Enter a unique campaign name.');f.campaign.reportValidity();f.campaign.oninput=()=>f.campaign.setCustomValidity('');return}
+ data.unshift([n,'Draft',0,0,0,0,f.message.value]);modal.close();reset()}
+}
+$('notes').onclick=()=>show('Why change Campaigns?','<p>Which audience is more likely to reply? In the <a href="https://ampliflow.in/assets/img/product/campaigns.png" target="_blank" rel="noopener">original preview</a>, each campaign has its own segmented bar and small count labels. Comparing results takes several scans.</p><h3>Compare volume and efficiency</h3><p>Sort by most replies, then by highest reply rate. SaaS Founders leads on volume (60 replies), but Agency Outreach wins on rate (42 out of 200, or 21%). Open either row to see the breakdown.</p><h3>How I’d test it</h3><p>Give users the same campaigns in both layouts. Measure time and errors when identifying the highest reply rate. Check keyboard navigation, narrow screens and drafts with no messages.</p><small>Independent prototype · Fictional data and illustrative trend lines · Built by Bhanu Polimera</small>')
+render()
+}
+</script></html>
+
